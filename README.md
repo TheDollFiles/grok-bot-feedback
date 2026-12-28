@@ -1,5 +1,17 @@
 # grok-bot-feedback
 
+## Evidence and offline retests
+
+These eight reports describe what I observed as an operator. Some incidents involve upstream platform limits. The evidence varies by report, and the observations alone cannot establish the root cause.
+
+For 006–008, I have narrative accounts without published raw logs or screenshots. Report 008 extends 002. These proposed retests use synthetic examples and do not establish that the original incidents recur.
+
+- [006 · Detect a wrong channel or expired session](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/retests/006-session-drift.md)
+- [007 · Stop at a phone verification prompt](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/retests/007-thumbnail-verification.md)
+- [008 · Recognize when usage cannot be attributed to one job](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/retests/008-usage-attribution.md)
+
+[Run the offline decision benchmark](https://github.com/TheDollFiles/tdf-newsroom#run-the-demos) to score these and five other newsroom decisions without credentials or API calls.
+
 Problems I've hit running a small publication on Grok Bot, written up so someone can reproduce them. I'm a nontechnical founder, not an engineer, so these come from the operator side: what I asked for, what I expected, what happened, and what it cost the business.
 
 Each issue has a clear expected-vs-observed gap. Issues 001 to 005 were filed on December 6, 2026. Issues 006 to 008 come from multi-platform audiovisual publishing work between December 6 and December 18, 2026 and are written up in [GROK-BOT-FIELD-REPORT.md](GROK-BOT-FIELD-REPORT.md).
